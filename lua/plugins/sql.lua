@@ -23,8 +23,7 @@ return {
       vim.g.db_ui_use_nerd_fonts = true
       vim.g.db_ui_use_nvim_notify = true
       vim.g.dbs = {
-        CDO_DEV = "oracle://00753012:N3v3rm0re_1@dbdcdo01.intranet.mango.es:1521/DBDCDO01",
-        CDO_PRE = "oracle://00753012:N3v3rm0re_1@ibdcdo01.intranet.mango.es:1521/ibdcdo01",
+       
       }
 
       -- NOTE: The default behavior of auto-execution of queries on save is disabled
